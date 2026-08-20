@@ -1,0 +1,6 @@
+# Protect API Keys
+.env
+
+# Ignore Python cache
+__pycache__/
+*.pyc
